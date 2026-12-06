@@ -49,3 +49,18 @@ O intrare pe săptămână, completată la sfârșitul săptămânii. Scrieți c
 - **Ce urmează:** Aplicarea practică a noțiunilor de testare API în etapele următoare ale stagiului de practică și actualizarea documentației aferente.
 - **Blocaje, întrebări pentru coordonator sau tutore:** Niciun blocaj; conceptele introductive din tutorial sunt clare.
 - **Instrumente de asistență utilizate (inclusiv AI) și pentru ce:** YouTube / Postman (pentru parcurgerea tutorialului video și familiarizarea cu fluxurile de testare API). Asistent AI (pentru sinteza conceptelor cheie din tutorial și redactarea intrării în jurnal).
+## Săptămâna 7 (25.11.2026)
+
+- **Ce am făcut:** Am început aplicarea practică a testării API în Postman pe site-ul `olx.ro`, identificând request-urile relevante din browser prin DevTools (*Network -> Fetch/XHR*), importându-le în Postman și configurând primele scenarii de căutare și filtrare (căutări pe zona auto, caz fără rezultate și filtru de preț cu verificare de categorii și număr de rezultate), respectând restricția de a folosi doar metodele `GET` și `POST` (fără `DELETE` și `PATCH`).
+- **Ce am învățat:** Am văzut concret cum se extrag și se retrimit cererile HTTP observate în trafic, cum se verifică răspunsurile JSON și cum se scriu aserțiuni de bază în `Scripts -> Post-response` pentru validarea codului `200 OK` și a structurii datelor.
+- **Ce urmează:** Completarea colecției `Olx API` cu paginare și request de tip `POST`, rularea completă a testelor, exportul fișierului `.json` și actualizarea caietului de practică.
+- **Blocaje, întrebări pentru coordonator sau tutore:** Fără blocaje; am clarificat pașii de export a colecției și verificarea răspunsurilor la modificarea parametrilor.
+- **Instrumente de asistență utilizate (inclusiv AI) și pentru ce:** Google Chrome DevTools și Postman (pentru captarea request-urilor, configurarea testelor și rularea colecției). Asistent AI (pentru îndrumare pas cu pas la configurarea request-urilor, exportul colecției și redactarea prezentării).
+
+## Săptămâna 8 (02.12.2026)
+
+- **Ce am făcut:** Am extins și finalizat colecția `Olx API` în Postman adăugând request-ul de paginare (`offset=40`) și un request de tip `POST` (`GraphQL`), am verificat trecerea tuturor celor 14 teste la rularea colecției, am exportat colecția în format `.json` și am redactat secțiunile aferente etapei `S1-E5` în caietul de practică.
+- **Ce am învățat:** Am consolidat modul în care parametrii de paginare (precum `offset`) deplasează setul de rezultate fără a modifica totalul general al căutării, precum și modul în care se documentează și se exportă o colecție Postman completă pentru predare.
+- **Ce urmează:** Continuarea activităților de practică pe următoarele etape din planul de lucru și menținerea la zi a jurnalului și a caietului în depozitul GitHub.
+- **Blocaje, întrebări pentru coordonator sau tutore:** Niciun blocaj; colecția și documentația etapei curente sunt pregătite.
+- **Instrumente de asistență utilizate (inclusiv AI) și pentru ce:** Postman și LaTeX / GitHub (pentru rularea și exportul colecției `.json` și actualizarea caietului de practică). Asistent AI (pentru formularea sintezei de prezentare, redactarea secțiunilor din caietul de practică și actualizarea jurnalului).
