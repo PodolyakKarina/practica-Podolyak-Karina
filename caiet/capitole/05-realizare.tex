@@ -11,7 +11,7 @@ Ulterior, am aplicat aceste noțiuni pe site-ul \texttt{olx.ro}, identificând r
 
 Pentru validarea automată a răspunsurilor am adăugat în \texttt{Scripts $\rightarrow$ Post-response} verificări pentru codul de stare \texttt{200 OK}, formatul JSON valid și prezența câmpurilor așteptate în răspuns:
 
-\begin{cod}[language=JavaScript]
+\begin{cod}
 pm.test("Status code is 200", function () {
     pm.response.to.have.status(200);
 });

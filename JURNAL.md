@@ -49,6 +49,7 @@ O intrare pe săptămână, completată la sfârșitul săptămânii. Scrieți c
 - **Ce urmează:** Aplicarea practică a noțiunilor de testare API în etapele următoare ale stagiului de practică și actualizarea documentației aferente.
 - **Blocaje, întrebări pentru coordonator sau tutore:** Niciun blocaj; conceptele introductive din tutorial sunt clare.
 - **Instrumente de asistență utilizate (inclusiv AI) și pentru ce:** YouTube / Postman (pentru parcurgerea tutorialului video și familiarizarea cu fluxurile de testare API). Asistent AI (pentru sinteza conceptelor cheie din tutorial și redactarea intrării în jurnal).
+
 ## Săptămâna 7 (25.11.2026)
 
 - **Ce am făcut:** Am început aplicarea practică a testării API în Postman pe site-ul `olx.ro`, identificând request-urile relevante din browser prin DevTools (*Network -> Fetch/XHR*), importându-le în Postman și configurând primele scenarii de căutare și filtrare (căutări pe zona auto, caz fără rezultate și filtru de preț cu verificare de categorii și număr de rezultate), respectând restricția de a folosi doar metodele `GET` și `POST` (fără `DELETE` și `PATCH`).
